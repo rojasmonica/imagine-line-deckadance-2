@@ -75,3 +75,4 @@ No, both versions share the Deckadance 2 application registration. Uninstall 20.
 Deckadance is a trademark of Image-Line Software NV. Windows is a trademark of Microsoft Corporation. Image-Line is not affiliated with Microsoft.
 
 <!-- m:3e8b474c06 -->
+
